@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mas Limpio | Servicios Profesionales de Limpieza y Desinfección</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuente Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            900: '#134e4a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Barra de Navegación -->
+    <header class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-sky-600 flex items-center justify-center text-white shadow-lg shadow-brand-500/30 group-hover:scale-105 transition-transform">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-extrabold tracking-tight text-slate-900">Mas <span class="text-brand-600">Limpio</span></span>
+                        <span class="block text-[10px] font-medium text-slate-500 uppercase tracking-wider -mt-1">Limpieza Integral</span>
+                    </div>
+                </a>
+
+                <!-- Menú Escritorio -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#servicios" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Servicios</a>
+                    <a href="#cotizador" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Cotizador Online</a>
+                    <a href="#nosotros" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">¿Por qué elegirnos?</a>
+                    <a href="#testimonios" class="text-sm font-medium text-slate-600 hover:text-brand-600 transition-colors">Opiniones</a>
+                </nav>
+
+                <!-- Botón CTA Escritorio -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="#cotizador" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-md shadow-brand-600/20 transition-all hover:-translate-y-0.5">
+                        <i data-lucide="calculator" class="w-4 h-4"></i>
+                        Presupuesto Rápido
+                    </a>
+                </div>
+
+                <!-- Botón Menú Móvil -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-xl">
+            <a href="#servicios" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Servicios</a>
+            <a href="#cotizador" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Cotizador Online</a>
+            <a href="#nosotros" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">¿Por qué elegirnos?</a>
+            <a href="#testimonios" class="block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Opiniones</a>
+            <div class="pt-2">
+                <a href="#cotizador" class="w-full flex justify-center items-center gap-2 bg-brand-600 text-white font-semibold px-5 py-3.5 rounded-xl shadow-md">
+                    Solicitar Presupuesto
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Hero (Portada) -->
+    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+        <!-- Fondos decorativos -->
+        <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-brand-100/70 via-sky-50/40 to-slate-50"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Texto Principal -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100/80 text-brand-700 text-xs font-semibold tracking-wide uppercase">
+                        <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+                        Personal Asegurado y Productos Certificados
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+                        Tu espacio impecable, <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-sky-600">sin que muevas un dedo.</span>
+                    </h1>
+                    
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Especialistas en limpieza profunda de hogares, finales de obra, mantenimiento periódico y desinfección profesional. Recupera tu tiempo libre mientras cuidamos cada rincón.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <a href="#cotizador" class="inline-flex justify-center items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold px-7 py-4 rounded-2xl shadow-lg shadow-brand-600/25 transition-all hover:-translate-y-0.5 text-base">
+                            Calcular Presupuesto Ahora
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#servicios" class="inline-flex justify-center items-center gap-2 bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 font-semibold px-7 py-4 rounded-2xl shadow-sm transition-all text-base">
+                            Explorar Servicios
+                        </a>
+                    </div>
+
+                    <!-- Indicadores de confianza -->
+                    <div class="pt-6 grid grid-cols-3 gap-4 border-t border-slate-200/80 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl font-extrabold text-slate-900">+500</p>
+                            <p class="text-xs text-slate-500 font-medium">Espacios limpios</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-slate-900">100%</p>
+                            <p class="text-xs text-slate-500 font-medium">Garantía de calidad</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-extrabold text-slate-900">Eco</p>
+                            <p class="text-xs text-slate-500 font-medium">Insumos seguros</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Visual Derecha -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-200 aspect-[4/3] lg:aspect-[4/5]">
+                        <img 
+                            src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" 
+                            onerror="this.src='https://placehold.co/800x1000/0d9488/ffffff?text=Limpieza+Profesional'"
+                            alt="Equipo de limpieza profesional trabajando" 
+                            class="w-full h-full object-cover"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/70 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 text-white">
+                            <div class="flex items-center gap-2 text-brand-300 text-sm font-semibold mb-1">
+                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                                Protocolo Hospitalario & Hogar
+                            </div>
+                            <p class="text-sm text-slate-200">Equipamiento industrial y productos biodegradables incluidos en cada visita.</p>
+                        </div>
+                    </div>
+
+                    <!-- Badge Flotante -->
+                    <div class="hidden sm:flex items-center gap-3 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 absolute -bottom-6 -left-6">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center">
+                            <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-slate-900">4.9 / 5 Estrellas</p>
+                            <p class="text-xs text-slate-500">Basado en clientes verificados</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section id="servicios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Nuestras Especialidades</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Soluciones a medida para cada necesidad</h2>
+                <p class="text-slate-600">Contamos con cuadrillas capacitadas y maquinaria específica según el tipo de intervención que requiera tu propiedad.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Servicio 1: Limpieza de Casas -->
+                <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-500/40 hover:shadow-xl hover:shadow-brand-500/5 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i data-lucide="home" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Limpieza de Casas</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            Limpieza profunda o puntual de departamentos y casas. Nos encargamos de cocinas, baños, vidrios, pisos y mobiliario al detalle.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-600 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Desengrase profundo de cocina</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Limpieza de vidrios y aberturas</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Aspirado de tapizados y alfombras</li>
+                        </ul>
+                    </div>
+                    <button onclick="seleccionarServicio('hogar')" class="w-full py-3 px-4 rounded-xl bg-white group-hover:bg-brand-600 text-slate-700 group-hover:text-white border border-slate-200 group-hover:border-brand-600 text-sm font-semibold transition-colors">
+                        Cotizar Hogar
+                    </button>
+                </div>
+
+                <!-- Servicio 2: Final de Obra -->
+                <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-500/40 hover:shadow-xl hover:shadow-brand-500/5 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i data-lucide="hard-hat" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Final de Obra</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            Dejamos propiedades recién construidas o remodeladas listas para habitar o entregar, eliminando todo rastro de construcción.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-600 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Remoción de restos de pintura y yeso</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Aspirado industrial de polvillo fino</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Tratamiento y curado de pisos</li>
+                        </ul>
+                    </div>
+                    <button onclick="seleccionarServicio('obra')" class="w-full py-3 px-4 rounded-xl bg-white group-hover:bg-brand-600 text-slate-700 group-hover:text-white border border-slate-200 group-hover:border-brand-600 text-sm font-semibold transition-colors">
+                        Cotizar Final de Obra
+                    </button>
+                </div>
+
+                <!-- Servicio 3: Mantenimiento -->
+                <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-500/40 hover:shadow-xl hover:shadow-brand-500/5 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i data-lucide="calendar-check" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Mantenimiento</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            Planes semanales, quincenales o mensuales para hogares, oficinas, consorcios y locales comerciales con personal fijo asignado.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-600 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Frecuencia flexible a tu medida</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Supervisión periódica de calidad</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Reemplazo garantizado por ausencias</li>
+                        </ul>
+                    </div>
+                    <button onclick="seleccionarServicio('mantenimiento')" class="w-full py-3 px-4 rounded-xl bg-white group-hover:bg-brand-600 text-slate-700 group-hover:text-white border border-slate-200 group-hover:border-brand-600 text-sm font-semibold transition-colors">
+                        Cotizar Mantenimiento
+                    </button>
+                </div>
+
+                <!-- Servicio 4: Desinfección -->
+                <div class="group bg-slate-50 hover:bg-white rounded-3xl p-7 border border-slate-200/80 hover:border-brand-500/40 hover:shadow-xl hover:shadow-brand-500/5 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <i data-lucide="shield-alert" class="w-7 h-7"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Desinfección</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                            Sanitización profunda mediante nebulización en frío y vapor seco para eliminar el 99.9% de virus, bacterias, ácaros y hongos.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-600 mb-6">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Amonio cuaternario de 5ta generación</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Seguro para niños y mascotas</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600"></i> Ideal post-mudanza o alergias</li>
+                        </ul>
+                    </div>
+                    <button onclick="seleccionarServicio('desinfeccion')" class="w-full py-3 px-4 rounded-xl bg-white group-hover:bg-brand-600 text-slate-700 group-hover:text-white border border-slate-200 group-hover:border-brand-600 text-sm font-semibold transition-colors">
+                        Cotizar Desinfección
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Cotizador Interactivo -->
+    <section id="cotizador" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-500/10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-sky-500/10 blur-3xl"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <span class="text-brand-400 font-semibold text-sm uppercase tracking-wider">Presupuesto Instantáneo</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold">Calcula el valor estimado de tu servicio</h2>
+                <p class="text-slate-400 text-sm sm:text-base">Personaliza los detalles de tu espacio y envíanos tu solicitud directamente por WhatsApp o formulario.</p>
+            </div>
+
+            <div class="bg-slate-800/80 backdrop-blur-md border border-slate-700 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <div class="grid lg:grid-cols-12 gap-10">
+                    <!-- Controles del Cotizador -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <!-- Paso 1: Tipo de Servicio -->
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-300 mb-3">1. Selecciona el tipo de servicio</label>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="service-selector">
+                                <button type="button" data-service="hogar" class="service-btn active-service p-3 rounded-2xl border-2 border-brand-500 bg-brand-500/20 text-white text-center transition-all">
+                                    <i data-lucide="home" class="w-5 h-5 mx-auto mb-1 text-brand-400"></i>
+                                    <span class="block text-xs font-semibold">Casas</span>
+                                </button>
+                                <button type="button" data-service="obra" class="service-btn p-3 rounded-2xl border-2 border-slate-700 bg-slate-800/50 text-slate-300 hover:border-slate-600 text-center transition-all">
+                                    <i data-lucide="hard-hat" class="w-5 h-5 mx-auto mb-1 text-amber-400"></i>
+                                    <span class="block text-xs font-semibold">Final Obra</span>
+                                </button>
+                                <button type="button" data-service="mantenimiento" class="service-btn p-3 rounded-2xl border-2 border-slate-700 bg-slate-800/50 text-slate-300 hover:border-slate-600 text-center transition-all">
+                                    <i data-lucide="calendar-check" class="w-5 h-5 mx-auto mb-1 text-emerald-400"></i>
+                                    <span class="block text-xs font-semibold">Mantenim.</span>
+                                </button>
+                                <button type="button" data-service="desinfeccion" class="service-btn p-3 rounded-2xl border-2 border-slate-700 bg-slate-800/50 text-slate-300 hover:border-slate-600 text-center transition-all">
+                                    <i data-lucide="shield-alert" class="w-5 h-5 mx-auto mb-1 text-purple-400"></i>
+                                    <span class="block text-xs font-semibold">Desinfección</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Paso 2: Tamaño / Metros Cuadrados -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="sqm-range" class="text-sm font-semibold text-slate-300">2. Superficie aproximada (m²)</label>
+                                <span id="sqm-display" class="px-3 py-1 rounded-lg bg-brand-500/20 text-brand-300 font-bold text-sm">80 m²</span>
+                            </div>
+                            <input type="range" id="sqm-range" min="30" max="400" step="10" value="80" class="w-full h-2 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-brand-500">
+                            <div class="flex justify-between text-xs text-slate-500 mt-1">
+                                <span>30 m² (Monoambiente)</span>
+                                <span>200 m²</span>
+                                <span>400+ m² (Casa grande / Local)</span>
+                            </div>
+                        </div>
+
+                        <!-- Paso 3: Adicionales -->
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-300 mb-3">3. Adicionales y condiciones</label>
+                            <div class="grid sm:grid-cols-2 gap-3">
+                                <label class="flex items-center gap-3 p-3.5 rounded-2xl border border-slate-700 bg-slate-800/40 cursor-pointer hover:border-slate-600 transition-colors">
+                                    <input type="checkbox" id="extra-insumos" checked class="w-4 h-4 rounded text-brand-500 focus:ring-brand-500 bg-slate-700 border-slate-600">
+                                    <span class="text-sm text-slate-200">Insumos y maquinaria (+$10.000)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3.5 rounded-2xl border border-slate-700 bg-slate-800/40 cursor-pointer hover:border-slate-600 transition-colors">
+                                    <input type="checkbox" id="extra-traslado" checked class="w-4 h-4 rounded text-brand-500 focus:ring-brand-500 bg-slate-700 border-slate-600">
+                                    <span class="text-sm text-slate-200">Traslado de equipo (+$10.000)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3.5 rounded-2xl border border-slate-700 bg-slate-800/40 cursor-pointer hover:border-slate-600 transition-colors">
+                                    <input type="checkbox" id="extra-mascotas" class="w-4 h-4 rounded text-brand-500 focus:ring-brand-500 bg-slate-700 border-slate-600">
+                                    <span class="text-sm text-slate-200">Hay mascotas en el hogar (+$20.000)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3.5 rounded-2xl border border-slate-700 bg-slate-800/40 cursor-pointer hover:border-slate-600 transition-colors">
+                                    <input type="checkbox" id="extra-vidrios" class="w-4 h-4 rounded text-brand-500 focus:ring-brand-500 bg-slate-700 border-slate-600">
+                                    <span class="text-sm text-slate-200">Limpieza profunda de vidrios (+$15.000)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Datos de contacto rápido -->
+                        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+                            <div>
+                                <label class="block text-xs font-medium text-slate-400 mb-1">Tu Nombre</label>
+                                <input type="text" id="client-name" placeholder="Ej: María Gómez" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-400 mb-1">Zona / Barrio</label>
+                                <input type="text" id="client-zone" placeholder="Ej: San Isidro / Palermo" class="w-full px-4 py-3 rounded-xl bg-slate-900/80 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-500">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resumen del Presupuesto -->
+                    <div class="lg:col-span-5 bg-slate-900/90 rounded-2xl p-6 sm:p-8 border border-slate-700/80 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                                <i data-lucide="receipt" class="w-5 h-5 text-brand-400"></i>
+                                Resumen Estimado
+                            </h3>
+                            
+                            <div class="space-y-3 text-sm border-b border-slate-800 pb-5 mb-5">
+                                <div class="flex justify-between text-slate-400">
+                                    <span>Servicio:</span>
+                                    <span id="summary-service" class="text-white font-medium">Limpieza de Casas</span>
+                                </div>
+                                <div class="flex justify-between text-slate-400">
+                                    <span>Superficie:</span>
+                                    <span id="summary-sqm" class="text-white font-medium">80 m²</span>
+                                </div>
+                                <div class="flex justify-between text-slate-400">
+                                    <span>Personal estimado:</span>
+                                    <span id="summary-staff" class="text-white font-medium">2 Operarios</span>
+                                </div>
+                                <div class="flex justify-between text-slate-400">
+                                    <span>Duración aprox.:</span>
+                                    <span id="summary-hours" class="text-white font-medium">4 horas</span>
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <span class="text-xs text-slate-400 uppercase tracking-wider block mb-1">Inversión Estimada</span>
+                                <div class="flex items-baseline gap-2">
+                                    <span id="total-price" class="text-4xl font-extrabold text-brand-400">$120.000</span>
+                                    <span class="text-xs text-slate-500">ARS (sujeto a visita)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <button type="button" onclick="reservarPorWhatsApp()" class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all">
+                                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                Enviar Cotización por WhatsApp
+                            </button>
+                            <button type="button" onclick="confirmarReservaWeb()" class="w-full py-3 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-sm border border-slate-700 transition-all">
+                                Solicitar Llamada de Asesor
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Por Qué Elegirnos -->
+    <section id="nosotros" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Compromiso y Confianza</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Tranquilidad total al abrir las puertas de tu espacio</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Sabemos lo importante que es confiar en quienes ingresan a tu hogar o empresa. Por eso aplicamos estrictos procesos de selección y capacitación continua.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-6 pt-2">
+                        <div class="flex gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="user-check" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-base">Personal Asegurado</h4>
+                                <p class="text-xs text-slate-600 mt-1">Todo nuestro equipo cuenta con ART, seguro de responsabilidad civil y antecedentes verificados.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="spray-can" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-base">Maquinaria Propia</h4>
+                                <p class="text-xs text-slate-600 mt-1">Llevamos aspiradoras industriales, hidrolavadoras, vaporetas y productos profesionales.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="leaf" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-base">Productos Eco-Friendly</h4>
+                                <p class="text-xs text-slate-600 mt-1">Fórmulas biodegradables de alto poder desinfectante, seguras para niños y mascotas.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="award" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-base">Garantía de Satisfacción</h4>
+                                <p class="text-xs text-slate-600 mt-1">Si algún sector no quedó como esperabas, volvemos dentro de las 24 hs sin costo adicional.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proceso en 3 pasos -->
+                <div class="bg-white p-8 sm:p-10 rounded-3xl shadow-xl border border-slate-200/80 space-y-8">
+                    <h3 class="text-2xl font-bold text-slate-900">¿Cómo trabajamos?</h3>
+                    
+                    <div class="space-y-6 relative before:absolute before:left-5 before:top-2 before:bottom-2 before:w-0.5 before:bg-slate-200">
+                        <div class="relative flex gap-5">
+                            <div class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0 z-10 shadow-md">1</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Cotizas y reservas tu turno</h4>
+                                <p class="text-sm text-slate-600 mt-1">Usas nuestra calculadora o nos escribes por WhatsApp indicando el tipo de limpieza y fecha ideal.</p>
+                            </div>
+                        </div>
+
+                        <div class="relative flex gap-5">
+                            <div class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0 z-10 shadow-md">2</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Llegamos puntuales y equipados</h4>
+                                <p class="text-sm text-slate-600 mt-1">Nuestro equipo uniformado se presenta con todos los insumos y herramientas necesarias para trabajar.</p>
+                            </div>
+                        </div>
+
+                        <div class="relative flex gap-5">
+                            <div class="w-10 h-10 rounded-full bg-brand-600 text-white font-bold flex items-center justify-center shrink-0 z-10 shadow-md">3</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Revisión final y disfrute</h4>
+                                <p class="text-sm text-slate-600 mt-1">Verificamos cada ambiente junto a ti para asegurar un resultado impecable.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-brand-600 font-semibold text-sm uppercase tracking-wider">Experiencias Reales</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Lo que dicen nuestros clientes</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200/70 space-y-4">
+                    <div class="flex text-amber-400 gap-1">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic">"Contratamos el servicio de final de obra para nuestra casa y fue increíble. Sacaron hasta la última mancha de pintura en los porcelanatos y dejaron los vidrios brillando."</p>
+                    <div class="pt-2 border-t border-slate-200/60">
+                        <p class="font-bold text-slate-900 text-sm">Carolina Méndez</p>
+                        <p class="text-xs text-slate-500">Servicio: Final de Obra</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200/70 space-y-4">
+                    <div class="flex text-amber-400 gap-1">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic">"Tenemos abono semanal de mantenimiento en nuestras oficinas. Siempre puntuales, súper respetuosos y con un aroma a limpio espectacular."</p>
+                    <div class="pt-2 border-t border-slate-200/60">
+                        <p class="font-bold text-slate-900 text-sm">Martín Echeverría</p>
+                        <p class="text-xs text-slate-500">Servicio: Mantenimiento Semanal</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-7 rounded-3xl border border-slate-200/70 space-y-4">
+                    <div class="flex text-amber-400 gap-1">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic">"Pedimos limpieza profunda y desinfección antes de mudarnos con nuestro bebé. Nos dio muchísima tranquilidad ver el equipamiento profesional con el que trabajan."</p>
+                    <div class="pt-2 border-t border-slate-200/60">
+                        <p class="font-bold text-slate-900 text-sm">Lucía y Federico</p>
+                        <p class="text-xs text-slate-500">Servicio: Hogar + Desinfección</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-14 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-10 pb-10 border-b border-slate-800/80">
+                <div class="col-span-2 space-y-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-brand-600 flex items-center justify-center text-white">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xl font-extrabold text-white">Mas <span class="text-brand-500">Limpio</span></span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-md">
+                        Servicios integrales de limpieza residencial, comercial, final de obra y desinfección certificada. Calidad, confianza y atención personalizada.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Servicios</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#servicios" class="hover:text-brand-400 transition-colors">Limpieza de Casas</a></li>
+                        <li><a href="#servicios" class="hover:text-brand-400 transition-colors">Final de Obra</a></li>
+                        <li><a href="#servicios" class="hover:text-brand-400 transition-colors">Mantenimiento</a></li>
+                        <li><a href="#servicios" class="hover:text-brand-400 transition-colors">Desinfección Profunda</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Contacto</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-brand-500"></i> +54 9 11 7031-0742</li>
+                        <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-brand-500"></i> contacto@maslimpio.com</li>
+                        <li class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-brand-500"></i> Zona Norte y CABA</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <p>© 2026 Mas Limpio Limpieza Integral. Todos los derechos reservados.</p>
+                <p>Lunes a Sábados de 08:00 a 20:00 hs</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <button onclick="reservarPorWhatsApp()" aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 z-40 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl shadow-emerald-500/40 transition-transform hover:scale-110 flex items-center gap-2 group">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 ease-in-out whitespace-nowrap text-sm font-bold">
+            Consultar ahora
+        </span>
+    </button>
+
+    <!-- Modal / Notificación Personalizada (Reemplazo seguro de alert) -->
+    <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl text-center space-y-4 transform transition-all">
+            <div class="w-16 h-16 rounded-full bg-brand-100 text-brand-600 flex items-center justify-center mx-auto">
+                <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+            </div>
+            <h3 id="modal-title" class="text-xl font-bold text-slate-900">¡Solicitud Recibida!</h3>
+            <p id="modal-message" class="text-sm text-slate-600 leading-relaxed">
+                Hemos registrado los datos de tu presupuesto. Un asesor se comunicará contigo a la brevedad para confirmar disponibilidad.
+            </p>
+            <button onclick="cerrarModal()" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm transition-colors">
+                Entendido
+            </button>
+        </div>
+    </div>
+
+    <!-- Lógica JavaScript -->
+    <script>
+        // Inicializar iconos Lucide
+        lucide.createIcons();
+
+        // Menú móvil
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        // Estado del cotizador (Referencia 80 m² = Cocina, baño y 2 cuartos)
+        let currentService = 'hogar';
+        const serviceConfig = {
+            hogar: { name: 'Limpieza de Casas', baseFee: 60000, ratePerSqm: 500 }, // 80m² = $100.000
+            obra: { name: 'Final de Obra', baseFee: 90000, ratePerSqm: 750 }, // 80m² = $150.000
+            mantenimiento: { name: 'Mantenimiento', baseFee: 45000, ratePerSqm: 400 }, // 80m² = $77.000
+            desinfeccion: { name: 'Desinfección Profunda', baseFee: 55000, ratePerSqm: 450 } // 80m² = $91.000
+        };
+
+        const serviceBtns = document.querySelectorAll('.service-btn');
+        const sqmRange = document.getElementById('sqm-range');
+        const sqmDisplay = document.getElementById('sqm-display');
+        const extraInsumos = document.getElementById('extra-insumos');
+        const extraTraslado = document.getElementById('extra-traslado');
+        const extraMascotas = document.getElementById('extra-mascotas');
+        const extraVidrios = document.getElementById('extra-vidrios');
+
+        // Elementos de resumen
+        const summaryService = document.getElementById('summary-service');
+        const summarySqm = document.getElementById('summary-sqm');
+        const summaryStaff = document.getElementById('summary-staff');
+        const summaryHours = document.getElementById('summary-hours');
+        const totalPriceEl = document.getElementById('total-price');
+
+        // Función para actualizar cálculos
+        function actualizarCotizacion() {
+            const sqm = parseInt(sqmRange.value, 10);
+            const config = serviceConfig[currentService];
+
+            // Cálculo base escalable según superficie
+            let total = config.baseFee + (sqm * config.ratePerSqm);
+
+            // Adicionales exactos configurados
+            if (extraInsumos.checked) total += 10000;
+            if (extraTraslado.checked) total += 10000;
+            if (extraMascotas.checked) total += 20000;
+            if (extraVidrios.checked) total += 15000;
+
+            // Estimación de personal y horas
+            const staff = sqm > 140 ? '3 Operarios' : (sqm > 70 ? '2 Operarios' : '1 Operario');
+            const hours = Math.max(3, Math.round(sqm / 20)) + ' horas';
+
+            // Actualizar DOM
+            sqmDisplay.textContent = `${sqm} m²`;
+            summaryService.textContent = config.name;
+            summarySqm.textContent = `${sqm} m²`;
+            summaryStaff.textContent = staff;
+            summaryHours.textContent = hours;
+            totalPriceEl.textContent = '$' + total.toLocaleString('es-AR');
+        }
+
+        // Selección de botón de servicio
+        serviceBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                serviceBtns.forEach(b => {
+                    b.classList.remove('border-brand-500', 'bg-brand-500/20', 'text-white');
+                    b.classList.add('border-slate-700', 'bg-slate-800/50', 'text-slate-300');
+                });
+                btn.classList.remove('border-slate-700', 'bg-slate-800/50', 'text-slate-300');
+                btn.classList.add('border-brand-500', 'bg-brand-500/20', 'text-white');
+                
+                currentService = btn.dataset.service;
+                actualizarCotizacion();
+            });
+        });
+
+        // Seleccionar servicio desde las tarjetas superiores
+        function seleccionarServicio(tipo) {
+            const targetBtn = document.querySelector(`.service-btn[data-service="${tipo}"]`);
+            if (targetBtn) targetBtn.click();
+            document.getElementById('cotizador').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Listeners de inputs
+        sqmRange.addEventListener('input', actualizarCotizacion);
+        extraInsumos.addEventListener('change', actualizarCotizacion);
+        extraTraslado.addEventListener('change', actualizarCotizacion);
+        extraMascotas.addEventListener('change', actualizarCotizacion);
+        extraVidrios.addEventListener('change', actualizarCotizacion);
+
+        // Integración con WhatsApp
+        function reservarPorWhatsApp() {
+            const nombre = document.getElementById('client-name').value.trim() || 'Cliente';
+            const zona = document.getElementById('client-zone').value.trim() || 'A confirmar';
+            const servicio = serviceConfig[currentService].name;
+            const metros = sqmRange.value;
+            const precio = totalPriceEl.textContent;
+
+            let extras = [];
+            if (extraInsumos.checked) extras.push('Insumos');
+            if (extraTraslado.checked) extras.push('Traslado');
+            if (extraMascotas.checked) extras.push('Con mascotas');
+            if (extraVidrios.checked) extras.push('Vidrios profundos');
+            const textoExtras = extras.length > 0 ? extras.join(', ') : 'Ninguno';
+
+            const mensaje = `Hola Mas Limpio! Soy ${nombre} (Zona: ${zona}). Me gustaría consultar disponibilidad para:\n• *Servicio:* ${servicio}\n• *Superficie:* ${metros} m²\n• *Adicionales:* ${textoExtras}\n• *Presupuesto web estimado:* ${precio}`;
+            
+            // Número de WhatsApp de Mas Limpio
+            const telefono = '5491170310742'; 
+            const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+            window.open(url, '_blank');
+        }
+
+        // Modal de confirmación
+        function confirmarReservaWeb() {
+            const nombre = document.getElementById('client-name').value.trim();
+            const modal = document.getElementById('custom-modal');
+            const modalMsg = document.getElementById('modal-message');
+
+            if (nombre) {
+                modalMsg.textContent = `¡Gracias ${nombre}! Hemos registrado tu presupuesto estimado de ${totalPriceEl.textContent} para ${serviceConfig[currentService].name}. Te contactaremos a la brevedad.`;
+            } else {
+                modalMsg.textContent = `Hemos registrado tu presupuesto estimado de ${totalPriceEl.textContent} para ${serviceConfig[currentService].name}. Completa tu nombre o escríbenos por WhatsApp para coordinar el turno.`;
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function cerrarModal() {
+            const modal = document.getElementById('custom-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Inicializar valores al cargar
+        actualizarCotizacion();
+    </script>
+</body>
+</html>
